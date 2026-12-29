@@ -1,59 +1,56 @@
-# Customer Churn / Sales Trend Analysis
 
+# Customer Churn & Sales Trend Analysis
 
-## Project Overview
-This beginner-friendly project analyzes e-commerce transactions to understand revenue trends, product categories, customer segments, and customers who may be at risk of becoming inactive.
+## 1. Introduction
+This project analyzes e-commerce sales data and customer purchasing behavior using Python.
 
-## Project Requirements Covered
-Feature engineering and date extraction (year, month, quarter)
-Customer-level metrics and customer segmentation
-Pivot tables and monthly revenue trend calculations
-Simple inactivity-based customer churn-risk indicator
-Business recommendations summary
-Visualizations using Matplotlib
+## 2. Problem Statement
+Businesses need to understand sales trends, customer segments and customers who may be at risk of becoming inactive.
 
-## Tools and Libraries
-Python
-Pandas
-NumPy
-Matplotlib
+## 3. Objectives
+- Analyze monthly sales revenue.
+- Compare revenue across product categories.
+- Identify customer segments.
+- Identify customers at risk of inactivity.
+- Generate business recommendations.
 
-## Project Structure
-Project_03_Customer_Churn_Sales_Trend_Analysis/
-├── main.py
-├── requirements.txt
-├── README.md
-├── data/
-│   └── ecommerce_sales.csv       # Generated automatically if missing
-└── outputs/                      # Created automatically
+## 4. Technologies Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Google Colab
 
-## How to Run
-## Google Colab
-Upload main.py to Colab or paste its code into a notebook cell.
-Install libraries: !pip install -r requirements.txt
-Run: !python main.py
+## 5. Project Modules
+- Data Generation and Preparation
+- Data Cleaning
+- Exploratory Data Analysis
+- Sales Trend Analysis
+- Customer Segmentation
+- Churn Risk Analysis
+- Data Visualization
 
-## Laptop
-Install Python.
-Open a terminal in the project folder.
-Install libraries: pip install -r requirements.txt
-Run: python main.py
+## 6. Visualizations
+1. Monthly Revenue Trend
+2. Revenue by Category
+3. Customer Segments
+4. Customer Churn Risk
 
-## Dataset
-If data/ecommerce_sales.csv is not present, the script creates a reproducible sample e-commerce dataset for practice. You can replace it with your own CSV. Required columns: Order_ID, Order_Date, Customer_ID, Product, Category, Quantity, and Unit_Price. Optional columns: Discount and Sales.
+## 7. Outputs
+The outputs folder contains processed CSV files, charts and business recommendations.
 
-## Output Files
-The outputs folder is created automatically and contains:
-cleaned_sales_data.csv
-customer_segments_and_churn_risk.csv
-monthly_revenue_trend.csv
-category_revenue_pivot.csv
-customer_segment_pivot.csv
-business_recommendations.txt
-01_monthly_revenue_trend.png
-02_revenue_by_category.png
-03_customer_segments.png
-04_customer_churn_risk.png
+## 8. Churn Risk Method
+Customers inactive for more than 90 days without an order are classified as at risk using a simple practice rule. This is not a validated predictive churn model.
 
-## Learning Outcome
-Learn how to prepare transaction data, extract date features, summarize sales with pivot tables, segment customers, identify possible inactivity risk, and communicate findings through charts and practical recommendations.
+## 9. Conclusion
+This project demonstrates how Python-based data analysis can help understand sales performance, customer behavior and potential churn risk.
+
+## 10. How to Run
+Install the required packages:
+
+pip install -r requirements.txt
+
+Run the project:
+
+python main.py
