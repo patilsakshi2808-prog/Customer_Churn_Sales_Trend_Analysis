@@ -1,0 +1,6 @@
+BUSINESS RECOMMENDATIONS
+
+1. Top revenue category: Electronics. Consider maintaining stock and promoting related products.
+2. Highest-revenue month in this dataset: 2025-04. Review campaigns and seasonality for this period.
+3. 33 customers are marked At Risk because they have had no order in more than 90 days. Consider a win-back campaign.
+4. Use the customer segment file to create targeted offers for high-, medium-, and low-value customers.
